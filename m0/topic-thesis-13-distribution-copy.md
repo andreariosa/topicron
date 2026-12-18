@@ -182,24 +182,26 @@ This is one thesis at day 30, not a track record. Next updates: day 60 (11 Dec) 
 
 **Before posting:** the pull request with the results section is merged and the Claude Project re-synced; the founder confirms he wants to post (the Finnhub terms risk applies to figures shown to third parties, `docs/RISKS.md`, Data quality risks). After posting, record it in `m0/round-2-channels.md` §4 (the status table) and log any comment anonymously (§1.1).
 
-## 4. Day-60 update (drafted 2026-12-16; not yet posted)
+## 4. Day-60 update (drafted 2026-12-16; posted by the founder on X and Reddit on 2026-12-18)
 
 Facts only, hypothesis unchanged, next report named (the format of section 3). Plain text, no image: `docs/brand/BRAND.md` §4 rule 1 allows the checkpoint posts of thesis 13 as text, and only after the results section of the thesis is on `main`. The checkpoint was due on 11 December and the founder had promised the update for that day, so both posts say it is late; the numbers are those of the 11 December close, not of the posting day. Figures: `m0/topic-thesis-13-us-wireless-spacex.md`, results section (entry 12 October close, day 60 is the 11 December close, price return, dividends excluded). The exit post (11 January) follows in the same format, win or loss.
+
+**Dates.** The texts were drafted on 16 December with that date in them; the founder posted on 18 December, so he corrected the date and the delay ("seven days") in all three texts the same evening. The texts below are the corrected ones.
 
 **X, post 1 (272 characters)**
 
 ```text
-Thesis 13, day 60 (11 Dec close, posted 16 Dec; price return, dividends excluded).
+Thesis 13, day 60 (11 Dec close, posted 18 Dec; price return, dividends excluded).
 
 12 Oct entry to 11 Dec: VZ +12.0%, T +0.2%, TMUS +4.2%. Basket 40/40/20: +5.7%. SPY: -9.4%. Gap: +15.1 points (hurdle: +5 at day 90).
 
 One thesis, not a track record. Hypothesis unchanged.
 ```
 
-**X, post 2, as a reply to post 1 (273 characters, the link counts as 23)**
+**X, post 2, as a reply to post 1 (274 characters, the link counts as 23)**
 
 ```text
-Most of the gap is SPY's fall: 9.4 of the 15.1 points. Against a flat SPY the basket clears the hurdle by only 0.7. Posted five days late.
+Most of the gap is SPY's fall: 9.4 of the 15.1 points. Against a flat SPY the basket clears the hurdle by only 0.7. Posted seven days late.
 
 Next: exit 11 Jan, win or loss. AI-assisted; closes checked on two sources. Hypothesis, not advice.
 
@@ -209,7 +211,7 @@ Details: https://github.com/andreariosa/topicron/blob/main/m0/topic-thesis-13-us
 **Reddit, dated comment under the live r/SecurityAnalysis post** (no link, the post body and the hypothesis untouched, `m0/topic-thesis-13-distribution-copy.md` §1.1)
 
 ```text
-Update, 16 Dec 2026: day 60 of 90, measured at the 11 Dec close (posted five days after it), price return, dividends excluded, entry at the 12 Oct close.
+Update, 18 Dec 2026: day 60 of 90, measured at the 11 Dec close (posted seven days after it, sorry for the delay), price return, dividends excluded, entry at the 12 Oct close.
 
 VZ 42.78 -> 47.93 (+12.04%); T 22.49 -> 22.53 (+0.18%); TMUS 151.87 -> 158.27 (+4.21%); SPY 778.10 -> 705.29 (-9.36%).
 
@@ -220,4 +222,4 @@ Invalidation condition 3 has not triggered (lowest closes since 6 Nov: VZ 45.69,
 This is one thesis at day 60, not a track record. Next update: the exit on 11 Jan 2027, win or loss. Hypothesis, not investment advice.
 ```
 
-**Before posting:** the pull request with the results section is merged and the Claude Project re-synced; the founder confirms he wants to post and that the sentence on Starlink Mobile and on the Grain licences matches what he has read (the reads behind it are trade press, `m0/topic-thesis-13-us-wireless-spacex.md`, day-60 entry); the 11 December closes were compared with investing.com on 2026-12-16 (founder). The Finnhub terms risk applies to figures shown to third parties (`docs/RISKS.md`, Data quality risks). After posting, record it in `m0/round-2-channels.md` §4 (the status table) and log any comment anonymously (§1.1).
+**Before posting (done on 2026-12-18):** the pull request with the results section was merged (#21) and the Claude Project re-synced; the founder confirmed he wanted to post and the sentence on Starlink Mobile and on the Grain licences; the 11 December closes were compared with investing.com on 2026-12-16 (founder). The Finnhub terms risk applies to figures shown to third parties (`docs/RISKS.md`, Data quality risks). Log any comment anonymously (§1.1).
